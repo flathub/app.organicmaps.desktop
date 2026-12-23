@@ -10,7 +10,6 @@ finish-args:
   - --socket=fallback-x11
   - --socket=wayland
   - --device=dri
-  - --system-talk-name=org.freedesktop.GeoClue2.*
 modules:
   - name: organicmaps
     buildsystem: cmake-ninja
@@ -28,7 +27,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/organicmaps/organicmaps
-        commit: 3425055d9bce1233ae63a06aff3ada8cec1b80a4
+        commit: b62569a7bf8ac9943e8616d5415ded5f44b96f3d
         # The application version counts commits by their UTC date.
         disable-shallow-clone: true
         disable-lfs: true
